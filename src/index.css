@@ -1,0 +1,74 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Container Styling */
+.MuiContainer-root {
+  width: 100%;
+  max-width: 600px;
+  padding: 20px;
+}
+
+/* Title */
+h4.MuiTypography-root {
+  text-align: center;
+  color: white;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+/* Button */
+.MuiButton-root {
+  display: block;
+  margin: 0 auto 25px auto;
+}
+
+/* Card */
+.MuiCard-root {
+  border-radius: 12px;
+  margin-bottom: 15px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.MuiCard-root:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Availability Text */
+.MuiTypography-root .MuiTypography-colorTextSecondary {
+  font-weight: bold;
+}
+
+.MuiTypography-root .MuiTypography-colorTextPrimary {
+  font-weight: bold;
+}
+
+.MuiTypography-root:nth-child(3) {
+  color: green; /* In Stock */
+}
+
+.MuiTypography-root:nth-child(3).MuiTypography-root:nth-child(3):not(.MuiTypography-root:nth-child(3)) {
+  color: red; /* Out of Stock */
+}
+
+/* Empty State */
+p.MuiTypography-root {
+  text-align: center;
+  margin-top: 20px;
+  font-weight: 500;
+  color: #fff;
+}
